@@ -1,0 +1,51 @@
+body {
+  font-family: helvetica, arial, sans-serif;
+  margin: 2em;
+  color: #3d3d3d;
+  --mdc-theme-primary: #007f8b;
+}
+
+h1 {
+  color: #007f8b;
+}
+
+.videoView {
+  position: relative;
+  width: 480px;
+  margin-top: 20px;
+}
+
+video {
+  transform: scaleX(-1);
+}
+
+.output_canvas {
+  transform: scaleX(-1);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.invisible {
+  opacity: 0.2;
+}
+
+.blend-shapes-item {
+  display: flex;
+  align-items: center;
+  height: 20px;
+}
+
+.blend-shapes-label {
+  width: 120px;
+  text-align: right;
+  margin-right: 4px;
+}
+
+.blend-shapes-value {
+  height: 16px;
+  background-color: #007f8b;
+  color: white;
+  font-size: 12px;
+  padding-left: 5px;
+}
