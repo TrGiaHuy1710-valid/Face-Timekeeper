@@ -1,0 +1,29 @@
+body {
+  background: #111;
+  color: #eee;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+video, canvas {
+  border: 2px solid #444;
+  border-radius: 10px;
+  margin: 10px;
+}
+button {
+  padding: 8px 20px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+pre {
+  text-align: left;
+  background: #222;
+  color: #0f0;
+  padding: 10px;
+  border-radius: 5px;
+  width: 80%;
+  margin: auto;
+}
